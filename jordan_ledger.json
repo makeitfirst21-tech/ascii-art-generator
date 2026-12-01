@@ -4092,6 +4092,69 @@
           "result": "pending"
         }
       ]
+    },
+    {
+      "id": 192,
+      "date": "2026-12-01",
+      "author": "jordan",
+      "sport": "nba",
+      "description": "9-leg NBA (top 9 of the 12): Matas Buzelis 10+ points, Keyonte George 15+ points, Ja Morant 15+ points, Jalen Brunson 20+ points, Ayo Dosunmu 15+ points, Devin Booker 20+ points, Karl-Anthony Towns 10+ rebounds, Scottie Barnes 20+ points, Jalen Johnson 17+ points",
+      "price": 910.0,
+      "prob": 0.099,
+      "stake": 0.0,
+      "market_prob": null,
+      "book": null,
+      "result": "pending",
+      "closing_price": null,
+      "notes": "fair price; no book price. Built on the user's ask for the 9 most likely legs of the 12. Logged ~5:30 PM ET.",
+      "confidence": null,
+      "legs": [
+        {
+          "leg": "Matas Buzelis 10+ points (CHI @ NYK)",
+          "prob": 0.882,
+          "result": "pending"
+        },
+        {
+          "leg": "Keyonte George 15+ points (UTA @ GSW)",
+          "prob": 0.8,
+          "result": "pending"
+        },
+        {
+          "leg": "Ja Morant 15+ points (MIN @ POR)",
+          "prob": 0.79,
+          "result": "pending"
+        },
+        {
+          "leg": "Jalen Brunson 20+ points (CHI @ NYK)",
+          "prob": 0.781,
+          "result": "pending"
+        },
+        {
+          "leg": "Ayo Dosunmu 15+ points (MIN @ POR)",
+          "prob": 0.765,
+          "result": "pending"
+        },
+        {
+          "leg": "Devin Booker 20+ points (LAC @ PHX)",
+          "prob": 0.754,
+          "result": "pending"
+        },
+        {
+          "leg": "Karl-Anthony Towns 10+ rebounds (CHI @ NYK)",
+          "prob": 0.746,
+          "result": "pending"
+        },
+        {
+          "leg": "Scottie Barnes 20+ points (TOR @ HOU)",
+          "prob": 0.732,
+          "result": "pending"
+        },
+        {
+          "leg": "Jalen Johnson 17+ points (ATL @ MIA)",
+          "prob": 0.722,
+          "result": "pending"
+        }
+      ]
     }
   ]
 }
