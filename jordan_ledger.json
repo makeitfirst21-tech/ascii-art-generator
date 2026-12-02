@@ -3655,7 +3655,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "breakout board; forecast only. Curry, Butler, Moody, Porzingis OUT; Podziemski and Melton doubtful. Dimers proj 20.8, Statz 19.5. Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3672,7 +3672,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "breakout board; forecast only. Markkanen and Jaren Jackson Jr. OUT. Dimers proj 21.9. Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3689,7 +3689,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "breakout board; forecast only. Edwards, LaMelo, DiVincenzo OUT; 30 pts and 7 threes in last meeting; line 19.5 (Covers model leans under). Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3706,7 +3706,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "breakout board; forecast only. Lillard and Sharpe OUT, Avdija questionable; 17.4 ppg in 5 games back; Action likes over 20. Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3723,7 +3723,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "breakout board; forecast only. Kawhi and Barrett OUT; 26 ppg; lines 23.5-25.5; Dimers proj 23.2; HOU defense and slow pace. Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3740,7 +3740,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "breakout board; forecast only. Norman Powell (leading scorer) and Caleb Wilson OUT, Giddey day-to-day; line 14.5, Statz 16.2. Normal, sd 30% of median. No book price found; fair price. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3757,7 +3757,7 @@
       "stake": 0.0,
       "market_prob": 0.5418848167539266,
       "book": "Covers listing",
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "breakout board; forecast only. CJ McCollum OUT; 24 and 26 last two on 18+ shots; Giannis upgraded to probable. Normal, sd 30% of median.  Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3774,7 +3774,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Powell OUT; line 14.5. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3791,7 +3791,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Markkanen and JJJ OUT; proj 21.9. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3808,7 +3808,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Lillard and Sharpe OUT; minutes ramp after injury. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3825,7 +3825,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. 24.8 ppg, 24.5+ in 6 of last 8; PHX -6.5 blowout haircut. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3842,7 +3842,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Kawhi and Barrett OUT. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3859,7 +3859,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. line 19.5 (-138); McCollum OUT. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3876,7 +3876,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. lines 25.5-26.5; NYK -7.5 blowout haircut. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3893,7 +3893,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. line 19.5; usage spike without Edwards and LaMelo. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3910,7 +3910,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Drummond OUT (concussion), only Wiseman behind him; lines 11.5-13.5. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3927,7 +3927,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Jaylen Brown OUT; lines 23.5-24.5; PHI vs depleted MEM blowout haircut. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3944,7 +3944,7 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. rookie, role grows with 4 out and 2 doubtful. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3961,7 +3961,7 @@
       "stake": 0.0,
       "market_prob": 0.6362199416557224,
       "book": "Polymarket 68%",
-      "result": "pending",
+      "result": "win",
       "closing_price": null,
       "notes": "ticket leg; fair price, no book alt price. Polymarket 68% on 10+. Logged ~5:45 PM ET.",
       "confidence": null,
@@ -3978,40 +3978,40 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
-      "notes": "fair price; no book price. Legs treated as independent (cross-game or opposing teams).",
+      "notes": "fair price; no book price. Legs treated as independent (cross-game or opposing teams). 4 of 6 legs hit. Lost on Ja Morant 15+ points (12 pts), Devin Booker 20+ points (13 pts).",
       "confidence": null,
       "legs": [
         {
           "leg": "Matas Buzelis 10+ points (CHI @ NYK)",
           "prob": 0.882,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Keyonte George 15+ points (UTA @ GSW)",
           "prob": 0.8,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Ja Morant 15+ points (MIN @ POR)",
           "prob": 0.79,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Devin Booker 20+ points (LAC @ PHX)",
           "prob": 0.754,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Scottie Barnes 20+ points (TOR @ HOU)",
           "prob": 0.732,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Jalen Johnson 17+ points (ATL @ MIA)",
           "prob": 0.722,
-          "result": "pending"
+          "result": "win"
         }
       ]
     },
@@ -4026,70 +4026,70 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
-      "notes": "fair price; no book price. Legs treated as independent (cross-game or opposing teams).",
+      "notes": "fair price; no book price. Legs treated as independent (cross-game or opposing teams). 9 of 12 legs hit. Lost on Ja Morant 15+ points (12 pts), Devin Booker 20+ points (13 pts), Ayo Dosunmu 15+ points (~10 pts on 3-14).",
       "confidence": null,
       "legs": [
         {
           "leg": "Matas Buzelis 10+ points (CHI @ NYK)",
           "prob": 0.882,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Keyonte George 15+ points (UTA @ GSW)",
           "prob": 0.8,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Ja Morant 15+ points (MIN @ POR)",
           "prob": 0.79,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Devin Booker 20+ points (LAC @ PHX)",
           "prob": 0.754,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Scottie Barnes 20+ points (TOR @ HOU)",
           "prob": 0.732,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Jalen Johnson 17+ points (ATL @ MIA)",
           "prob": 0.722,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Jalen Brunson 20+ points (CHI @ NYK)",
           "prob": 0.781,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Ayo Dosunmu 15+ points (MIN @ POR)",
           "prob": 0.765,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Karl-Anthony Towns 10+ rebounds (CHI @ NYK)",
           "prob": 0.746,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Tyrese Maxey 20+ points (MEM @ PHI)",
           "prob": 0.722,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Yaxel Lendeborg 15+ points (UTA @ GSW)",
           "prob": 0.712,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Donovan Clingan 10+ points (MIN @ POR)",
           "prob": 0.719,
-          "result": "pending"
+          "result": "win"
         }
       ]
     },
@@ -4104,55 +4104,55 @@
       "stake": 0.0,
       "market_prob": null,
       "book": null,
-      "result": "pending",
+      "result": "loss",
       "closing_price": null,
-      "notes": "fair price; no book price. Built on the user's ask for the 9 most likely legs of the 12. Logged ~5:30 PM ET.",
+      "notes": "fair price; no book price. Built on the user's ask for the 9 most likely legs of the 12. Logged ~5:30 PM ET. 6 of 9 legs hit. Lost on Ja Morant 15+ points (12 pts), Ayo Dosunmu 15+ points (~10 pts on 3-14), Devin Booker 20+ points (13 pts).",
       "confidence": null,
       "legs": [
         {
           "leg": "Matas Buzelis 10+ points (CHI @ NYK)",
           "prob": 0.882,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Keyonte George 15+ points (UTA @ GSW)",
           "prob": 0.8,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Ja Morant 15+ points (MIN @ POR)",
           "prob": 0.79,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Jalen Brunson 20+ points (CHI @ NYK)",
           "prob": 0.781,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Ayo Dosunmu 15+ points (MIN @ POR)",
           "prob": 0.765,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Devin Booker 20+ points (LAC @ PHX)",
           "prob": 0.754,
-          "result": "pending"
+          "result": "loss"
         },
         {
           "leg": "Karl-Anthony Towns 10+ rebounds (CHI @ NYK)",
           "prob": 0.746,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Scottie Barnes 20+ points (TOR @ HOU)",
           "prob": 0.732,
-          "result": "pending"
+          "result": "win"
         },
         {
           "leg": "Jalen Johnson 17+ points (ATL @ MIA)",
           "prob": 0.722,
-          "result": "pending"
+          "result": "win"
         }
       ]
     }
